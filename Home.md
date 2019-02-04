@@ -9,4 +9,4 @@ A small list of features that IXM can provide include:
  * Acquiring remote dependencies at configure time
  * Extensible custom code generator support
 
-And much much more. Read [Getting Started](getting-started) for information on how to install IXM as a dependency in your project. For a sneak peak at *possible* future features, see the [Roadmap](roadmap).
+And much much more. Read [Getting Started](Getting-Started) for information on how to install IXM as a dependency in your project. For a sneak peak at *possible* future features, see the [Roadmap](Roadmap).
