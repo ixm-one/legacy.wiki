@@ -2,6 +2,7 @@
 
 The core command API for IXM can be broken down into the following modules:
 
+ * [Layout](Layout)
  * [Check](Check)
  * [Fetch](Fetch)
  * [Find](Find)
