@@ -6,8 +6,6 @@ reference*, which is in the form `PROVIDER{<recipe>,<options:...>}`. The exact
 syntax of both `recipe` and `options` is different based on the `PROVIDER`
 name. The current providers available are:
 
-## `HUB` {: .label
-
  * `HUB` (GitHub)
  * `LAB` (GitLab)
  * `BIT` (BitBucket)
